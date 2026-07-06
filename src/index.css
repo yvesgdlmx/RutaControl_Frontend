@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #f3f6fb;
+  color: #001333;
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::selection {
+  background: #dff1ff;
+  color: #075985;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.scrollbar-suave {
+  scrollbar-color: #9aa8ba #edf2f7;
+  scrollbar-width: thin;
+}
+
+.scrollbar-suave::-webkit-scrollbar {
+  width: 8px;
+}
+
+.scrollbar-suave::-webkit-scrollbar-track {
+  background: #edf2f7;
+  border-radius: 999px;
+}
+
+.scrollbar-suave::-webkit-scrollbar-thumb {
+  background: #9aa8ba;
+  border: 2px solid #edf2f7;
+  border-radius: 999px;
+}
+
+.scrollbar-suave::-webkit-scrollbar-thumb:hover {
+  background: #7f8ea3;
+}
